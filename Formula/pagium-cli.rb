@@ -1,16 +1,16 @@
 class PagiumCli < Formula
   desc "Agent-first CLI for Pagium vaults"
   homepage "https://pagium.app"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/inspirehub-labs/pagium/releases/download/v0.3.0/pagium-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "89952af6473086b4e3eb7062ab63b9546947813e6945ced074ea9724afe16db6"
+      url "https://github.com/inspirehub-labs/pagium/releases/download/v0.4.0/pagium-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "733786588a722ee5373b54e76b4568382aa7b526582e65f452b2f18a6861ac43"
     else
-      url "https://github.com/inspirehub-labs/pagium/releases/download/v0.3.0/pagium-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "17a25971959851e17ad47be053fe88cdf0552c4ebd5a6165b836759dfe5b9c42"
+      url "https://github.com/inspirehub-labs/pagium/releases/download/v0.4.0/pagium-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "ea8affbd47e39e9fc237c9adfcabf56f210442e28cd022bc5e0cdb340d7d8136"
     end
   end
 

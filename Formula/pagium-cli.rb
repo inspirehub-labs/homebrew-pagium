@@ -1,9 +1,3 @@
-# NOTE: The sha256 values below are placeholders until the first release
-# (v0.3.0) is tagged and uploaded in Task 37 of the CLI implementation plan.
-# After the release artifacts are published, replace:
-#   "REPLACE_WITH_ARM_SHA_AFTER_FIRST_RELEASE"
-#   "REPLACE_WITH_X86_SHA_AFTER_FIRST_RELEASE"
-# with the actual sha256 sums of the uploaded tarballs.
 class PagiumCli < Formula
   desc "Agent-first CLI for Pagium vaults"
   homepage "https://pagium.app"
@@ -13,10 +7,10 @@ class PagiumCli < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/inspirehub-labs/pagium/releases/download/v0.3.0/pagium-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_ARM_SHA_AFTER_FIRST_RELEASE"
+      sha256 "89952af6473086b4e3eb7062ab63b9546947813e6945ced074ea9724afe16db6"
     else
       url "https://github.com/inspirehub-labs/pagium/releases/download/v0.3.0/pagium-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_X86_SHA_AFTER_FIRST_RELEASE"
+      sha256 "17a25971959851e17ad47be053fe88cdf0552c4ebd5a6165b836759dfe5b9c42"
     end
   end
 
